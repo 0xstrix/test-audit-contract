@@ -1,0 +1,24 @@
+
+--- STDERR ---
+'forge clean' running (wd: /workspace/6acc75d2699d/repo)
+'forge config --json' running
+'forge build --build-info --skip ./test/** ./script/** --force' running (wd: /workspace/6acc75d2699d/repo)
+
+Detector: missing-zero-check
+Counter.setOwner(address).newOwner (src/Counter.sol#33) lacks a zero-check on :
+		- owner = newOwner (src/Counter.sol#34)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#missing-zero-address-validation
+
+Detector: solc-version
+Version constraint ^0.8.19 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)
+	- VerbatimInvalidDeduplication
+	- FullInlinerNonExpressionSplitArgumentEvaluationOrder
+	- MissingSideEffectsOnSelectorAccess.
+It is used by:
+	- ^0.8.19 (src/Counter.sol#2)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity
+
+Detector: unindexed-event-address
+Event Counter.OwnerChanged(address) (src/Counter.sol#10) has address parameters but no indexed parameters
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#unindexed-event-address-parameters
+. analyzed (1 contracts with 101 detectors), 3 result(s) found

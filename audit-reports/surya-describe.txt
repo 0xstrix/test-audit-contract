@@ -1,0 +1,12 @@
+ +  Counter 
+    - [Pub] <Constructor> #
+    - [Ext] increment #
+    - [Ext] decrement #
+    - [Ext] setOwner #
+       - modifiers: onlyOwner
+    - [Ext] reset #
+
+
+ ($) = payable function
+ # = non-constant function
+  

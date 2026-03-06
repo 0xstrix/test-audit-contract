@@ -1,0 +1,43 @@
+Compiling 21 files with Solc 0.8.19
+Solc 0.8.19 finished in 838.56ms
+Compiler run successful!
+
+--- STDERR ---
+note[unaliased-plain-import]: use named imports '{A, B}' or alias 'import ".." as X'
+ --> test/Counter.t.sol:4:8
+  |
+4 | import "forge-std/Test.sol";
+  |        ^^^^^^^^^^^^^^^^^^^^
+  |
+  = help: https://book.getfoundry.sh/reference/forge/forge-lint#unaliased-plain-import
+
+note[unwrapped-modifier-logic]: wrap modifier logic to reduce code size
+  --> src/Counter.sol:12:5
+   |
+12 | /     modifier onlyOwner() {
+13 | |         require(msg.sender == owner, "not owner");
+14 | |         _;
+15 | |     }
+   | |_____^
+   |
+help: wrap modifier logic to reduce code size
+   |
+12 ~     modifier onlyOwner() {
+13 +         _onlyOwner();
+14 +         _;
+15 +     }
+16 + 
+17 +     function _onlyOwner() internal {
+18 +         require(msg.sender == owner, "not owner");
+19 +     }
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#unwrapped-modifier-logic
+
+note[unaliased-plain-import]: use named imports '{A, B}' or alias 'import ".." as X'
+ --> test/Counter.t.sol:5:8
+  |
+5 | import "../src/Counter.sol";
+  |        ^^^^^^^^^^^^^^^^^^^^
+  |
+  = help: https://book.getfoundry.sh/reference/forge/forge-lint#unaliased-plain-import
+

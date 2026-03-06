@@ -1,0 +1,30 @@
+Compiling 21 files with Solc 0.8.19
+Solc 0.8.19 finished in 1.13s
+Compiler run successful!
+Analysing contracts...
+Running tests...
+
+Ran 6 tests for test/Counter.t.sol:CounterTest
+[PASS] test_Decrement() (gas: 24774)
+[PASS] test_Increment() (gas: 32485)
+[PASS] test_InitialCount() (gas: 9179)
+[PASS] test_Reset() (gas: 27293)
+[PASS] test_RevertSetOwnerNotOwner() (gas: 14223)
+[PASS] test_SetOwner() (gas: 16375)
+Suite result: ok. 6 passed; 0 failed; 0 skipped; finished in 71.53ms (162.90ms CPU time)
+
+Ran 1 test suite in 149.32ms (71.53ms CPU time): 6 tests passed, 0 failed, 0 skipped (6 total tests)
+
+╭-----------------+-----------------+-----------------+-------------+---------------╮
+| File            | % Lines         | % Statements    | % Branches  | % Funcs       |
++===================================================================================+
+| src/Counter.sol | 100.00% (16/16) | 100.00% (10/10) | 0.00% (0/2) | 100.00% (6/6) |
+|-----------------+-----------------+-----------------+-------------+---------------|
+| Total           | 100.00% (16/16) | 100.00% (10/10) | 0.00% (0/2) | 100.00% (6/6) |
+╰-----------------+-----------------+-----------------+-------------+---------------╯
+
+--- STDERR ---
+Warning: `--ir-minimum` enables `viaIR` with minimum optimization, which can result in inaccurate source mappings.
+Only use this flag as a workaround if you are experiencing "stack too deep" errors.
+Note that `viaIR` is production ready since Solidity 0.8.13 and above.
+See more: https://github.com/foundry-rs/foundry/issues/3357
