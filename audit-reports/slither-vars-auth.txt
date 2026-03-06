@@ -1,0 +1,18 @@
+
+--- STDERR ---
+'forge clean' running (wd: /workspace/d6ef87ecf74a/repo)
+'forge config --json' running
+'forge build --build-info --skip ./test/** ./script/** --force' running (wd: /workspace/d6ef87ecf74a/repo)
+INFO:Printers:
+Contract Counter
++-------------+-------------------------+---------------------------------------------------------+
+| Function    | State variables written | Conditions on msg.sender                                |
++-------------+-------------------------+---------------------------------------------------------+
+| constructor | ['owner']               | []                                                      |
+| increment   | ['count']               | []                                                      |
+| decrement   | ['count']               | []                                                      |
+| setOwner    | ['owner']               | ['require(bool,string)(msg.sender == owner,not owner)'] |
+| reset       | ['count']               | []                                                      |
++-------------+-------------------------+---------------------------------------------------------+
+
+INFO:Slither:. analyzed (1 contracts)

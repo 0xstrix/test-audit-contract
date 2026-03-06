@@ -1,0 +1,28 @@
+=== Mythril: src/Counter.sol ===
+Traceback (most recent call last):
+  File "/opt/venv/bin/myth", line 4, in <module>
+    from mythril.interfaces.cli import main
+  File "/opt/venv/lib/python3.11/site-packages/mythril/interfaces/cli.py", line 32, in <module>
+    _ = MythrilPluginLoader()
+        ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.11/site-packages/mythril/support/support_utils.py", line 31, in __call__
+    cls._instances[cls] = super(Singleton, cls).__call__(*args, **kwargs)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.11/site-packages/mythril/plugin/loader.py", line 30, in __init__
+    self._load_default_enabled()
+  File "/opt/venv/lib/python3.11/site-packages/mythril/plugin/loader.py", line 73, in _load_default_enabled
+    for plugin_name in PluginDiscovery().get_plugins(default_enabled=True):
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.11/site-packages/mythril/plugin/discovery.py", line 70, in get_plugins
+    for plugin_name, plugin_class in self.installed_plugins.items()
+                                     ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.11/site-packages/mythril/plugin/discovery.py", line 41, in installed_plugins
+    self.init_installed_plugins()
+  File "/opt/venv/lib/python3.11/site-packages/mythril/plugin/discovery.py", line 30, in init_installed_plugins
+    mythril_plugins = [
+                      ^
+  File "/opt/venv/lib/python3.11/site-packages/mythril/plugin/discovery.py", line 31, in <listcomp>
+    ep for ep in all_entry_points if ep.group == "mythril.plugins"
+                                     ^^^^^^^^
+AttributeError: 'str' object has no attribute 'group'
+

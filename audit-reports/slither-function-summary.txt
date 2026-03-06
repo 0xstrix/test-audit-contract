@@ -1,0 +1,27 @@
+
+--- STDERR ---
+'forge clean' running (wd: /workspace/d6ef87ecf74a/repo)
+'forge config --json' running
+'forge build --build-info --skip ./test/** ./script/** --force' running (wd: /workspace/d6ef87ecf74a/repo)
+INFO:Printers:
+Contract Counter
+Contract vars: ['count', 'owner']
+Inheritance:: []
+ 
++-------------------+------------+---------------+----------------+-----------+------------------------------------------+----------------+-----------------------+
+| Function          | Visibility | Modifiers     | Read           | Write     | Internal Calls                           | External Calls | Cyclomatic Complexity |
++-------------------+------------+---------------+----------------+-----------+------------------------------------------+----------------+-----------------------+
+| constructor()     | public     | []            | ['msg.sender'] | ['owner'] | []                                       | []             | 1                     |
+| increment()       | external   | []            | ['count']      | ['count'] | []                                       | []             | 1                     |
+| decrement()       | external   | []            | ['count']      | ['count'] | []                                       | []             | 1                     |
+| setOwner(address) | external   | ['onlyOwner'] | []             | ['owner'] | ['MODIFIER_CALL, Counter.onlyOwner()()'] | []             | 1                     |
+| reset()           | external   | []            | []             | ['count'] | []                                       | []             | 1                     |
++-------------------+------------+---------------+----------------+-----------+------------------------------------------+----------------+-----------------------+
+
++-------------+------------+-------------------------+-------+-----------------------------------------------------------------------+----------------+-----------------------+
+| Modifiers   | Visibility | Read                    | Write | Internal Calls                                                        | External Calls | Cyclomatic Complexity |
++-------------+------------+-------------------------+-------+-----------------------------------------------------------------------+----------------+-----------------------+
+| onlyOwner() | internal   | ['msg.sender', 'owner'] | []    | ['TMP_8(None) = SOLIDITY_CALL require(bool,string)(TMP_7,not owner)'] | []             | 1                     |
++-------------+------------+-------------------------+-------+-----------------------------------------------------------------------+----------------+-----------------------+
+
+INFO:Slither:. analyzed (1 contracts)

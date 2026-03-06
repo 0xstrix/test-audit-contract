@@ -1,0 +1,19 @@
+=== Project ===
+Name: repo
+Path: /workspace/d6ef87ecf74a/repo
+
+=== Source Files ===
+src/Counter.sol
+
+=== Line Counts ===
+    43  src/Counter.sol
+ total  43
+
+=== Solidity Versions ===
+pragma solidity ^0.8.19;
+
+=== Git Commit ===
+7e589de1517fd758dfaad92118b510d747dc00b8
+
+=== Date ===
+2026-03-06T15:32:11.209199+00:00
