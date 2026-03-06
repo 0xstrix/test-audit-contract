@@ -1,0 +1,12 @@
+No files changed, compilation skipped
+
+Ran 6 tests for test/Counter.t.sol:CounterTest
+[PASS] test_Decrement() (gas: 21744)
+[PASS] test_Increment() (gas: 30113)
+[PASS] test_InitialCount() (gas: 7879)
+[PASS] test_Reset() (gas: 23511)
+[PASS] test_RevertSetOwnerNotOwner() (gas: 11970)
+[PASS] test_SetOwner() (gas: 13737)
+Suite result: ok. 6 passed; 0 failed; 0 skipped; finished in 61.49ms (154.51ms CPU time)
+
+Ran 1 test suite in 137.41ms (61.49ms CPU time): 6 tests passed, 0 failed, 0 skipped (6 total tests)

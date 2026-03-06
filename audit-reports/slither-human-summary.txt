@@ -1,0 +1,23 @@
+
+--- STDERR ---
+'forge clean' running (wd: /workspace/5559b1f80c3f/repo)
+'forge config --json' running
+'forge build --build-info --skip ./test/** ./script/** --force' running (wd: /workspace/5559b1f80c3f/repo)
+INFO:Printers:
+Compiled with Foundry
+Total number of contracts in source files: 1
+Source lines of code (SLOC) in source files: 30
+Number of  assembly lines: 0
+Number of optimization issues: 0
+Number of informational issues: 2
+Number of low issues: 1
+Number of medium issues: 0
+Number of high issues: 0
+
+
++---------+-------------+------+------------+--------------+----------+
+| Name    | # functions | ERCS | ERC20 info | Complex code | Features |
++---------+-------------+------+------------+--------------+----------+
+| Counter | 5           |      |            | No           |          |
++---------+-------------+------+------------+--------------+----------+
+INFO:Slither:. analyzed (1 contracts)
